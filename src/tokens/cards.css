@@ -1,0 +1,124 @@
+/* Mario Typing Game - Card/Surface Tokens */
+
+/* Card Option 1: Clean Elevation */
+:root[data-cards="clean-elevation"] {
+  /* Card Shape */
+  --card-border-radius: 12px;
+  --card-border-width: 1px;
+  --card-border-style: solid;
+  
+  /* Card Elevation */
+  --card-elevation-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --card-elevation-base: 0 2px 8px rgba(0, 0, 0, 0.12);
+  --card-elevation-lg: 0 4px 16px rgba(0, 0, 0, 0.15);
+  --card-elevation-xl: 0 8px 32px rgba(0, 0, 0, 0.18);
+  
+  /* Card Hover Elevations */
+  --card-elevation-sm-hover: 0 2px 6px rgba(0, 0, 0, 0.15);
+  --card-elevation-base-hover: 0 4px 12px rgba(0, 0, 0, 0.18);
+  --card-elevation-lg-hover: 0 6px 20px rgba(0, 0, 0, 0.22);
+  --card-elevation-xl-hover: 0 12px 40px rgba(0, 0, 0, 0.25);
+  
+  /* Card Spacing */
+  --card-padding-sm: 16px;
+  --card-padding-base: 24px;
+  --card-padding-lg: 32px;
+  --card-gap-sm: 12px;
+  --card-gap-base: 16px;
+  --card-gap-lg: 24px;
+  
+  /* Card Colors */
+  --card-bg: var(--color-surface);
+  --card-bg-hover: #fafafa;
+  --card-bg-active: #f5f5f5;
+  --card-border: #e0e0e0;
+  --card-border-hover: #d0d0d0;
+  --card-border-active: var(--color-outline);
+  
+  /* Card Content */
+  --card-title-color: var(--color-text-primary);
+  --card-content-color: var(--color-text-secondary);
+  --card-meta-color: #999999;
+}
+
+/* Card Option 2: Gaming Vibrant */
+:root[data-cards="gaming-vibrant"] {
+  /* Card Shape */
+  --card-border-radius: 8px;
+  --card-border-width: 3px;
+  --card-border-style: solid;
+  
+  /* Card Elevation */
+  --card-elevation-sm: 0 2px 0 rgba(0, 0, 0, 0.2);
+  --card-elevation-base: 0 4px 0 rgba(0, 0, 0, 0.2);
+  --card-elevation-lg: 0 6px 0 rgba(0, 0, 0, 0.2);
+  --card-elevation-xl: 0 8px 0 rgba(0, 0, 0, 0.2);
+  
+  /* Card Hover Elevations */
+  --card-elevation-sm-hover: 0 4px 0 rgba(0, 0, 0, 0.25);
+  --card-elevation-base-hover: 0 6px 0 rgba(0, 0, 0, 0.25);
+  --card-elevation-lg-hover: 0 8px 0 rgba(0, 0, 0, 0.25);
+  --card-elevation-xl-hover: 0 10px 0 rgba(0, 0, 0, 0.25);
+  
+  /* Card Spacing */
+  --card-padding-sm: 18px;
+  --card-padding-base: 24px;
+  --card-padding-lg: 32px;
+  --card-gap-sm: 14px;
+  --card-gap-base: 18px;
+  --card-gap-lg: 24px;
+  
+  /* Card Colors */
+  --card-bg: var(--color-surface);
+  --card-bg-hover: #fff8f0;
+  --card-bg-active: #fff0e6;
+  --card-border: var(--color-primary);
+  --card-border-hover: #c41e3a;
+  --card-border-active: #a01729;
+  
+  /* Card Content */
+  --card-title-color: var(--color-text-primary);
+  --card-content-color: var(--color-text-secondary);
+  --card-meta-color: var(--color-primary);
+}
+
+/* Card Option 3: Soft Modern */
+:root[data-cards="soft-modern"] {
+  /* Card Shape */
+  --card-border-radius: 16px;
+  --card-border-width: 0px;
+  --card-border-style: none;
+  
+  /* Card Elevation */
+  --card-elevation-sm: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --card-elevation-base: 0 4px 20px rgba(0, 0, 0, 0.10);
+  --card-elevation-lg: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --card-elevation-xl: 0 16px 48px rgba(0, 0, 0, 0.15);
+  
+  /* Card Hover Elevations */
+  --card-elevation-sm-hover: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --card-elevation-base-hover: 0 6px 24px rgba(0, 0, 0, 0.14);
+  --card-elevation-lg-hover: 0 12px 40px rgba(0, 0, 0, 0.16);
+  --card-elevation-xl-hover: 0 20px 60px rgba(0, 0, 0, 0.18);
+  
+  /* Card Spacing */
+  --card-padding-sm: 20px;
+  --card-padding-base: 28px;
+  --card-padding-lg: 36px;
+  --card-gap-sm: 16px;
+  --card-gap-base: 20px;
+  --card-gap-lg: 28px;
+  
+  /* Card Colors */
+  --card-bg: var(--color-surface);
+  --card-bg-hover: #fafafa;
+  --card-bg-active: #f5f5f5;
+  --card-border: transparent;
+  --card-border-hover: transparent;
+  --card-border-active: transparent;
+  
+  /* Card Content */
+  --card-title-color: var(--color-text-primary);
+  --card-content-color: var(--color-text-secondary);
+  --card-meta-color: #999999;
+}
