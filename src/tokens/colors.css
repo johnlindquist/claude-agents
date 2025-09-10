@@ -1,0 +1,88 @@
+/* Mario Typing Game - Color Tokens */
+
+/* Base Color Palette - Option 1: Classic Mario */
+:root[data-theme="classic"] {
+  /* Primary Colors */
+  --color-mario-red: #e52521;
+  --color-mario-blue: #1976d2;
+  --color-mario-yellow: #ffd700;
+  --color-mario-green: #00c851;
+  
+  /* Semantic Colors */
+  --color-primary: var(--color-mario-red);
+  --color-secondary: var(--color-mario-blue);
+  --color-accent: var(--color-mario-yellow);
+  --color-success: var(--color-mario-green);
+  --color-warning: #ff8f00;
+  --color-error: #d32f2f;
+  
+  /* UI Colors */
+  --color-background: #87ceeb;
+  --color-surface: #ffffff;
+  --color-surface-variant: #f5f5f5;
+  --color-outline: #757575;
+  
+  /* Text Colors */
+  --color-text-primary: #212121;
+  --color-text-secondary: #757575;
+  --color-text-on-primary: #ffffff;
+  --color-text-on-secondary: #ffffff;
+}
+
+/* Base Color Palette - Option 2: Dark World */
+:root[data-theme="dark-world"] {
+  /* Primary Colors */
+  --color-mario-red: #b71c1c;
+  --color-mario-blue: #0d47a1;
+  --color-mario-yellow: #f57f17;
+  --color-mario-green: #1b5e20;
+  
+  /* Semantic Colors */
+  --color-primary: var(--color-mario-red);
+  --color-secondary: var(--color-mario-blue);
+  --color-accent: var(--color-mario-yellow);
+  --color-success: var(--color-mario-green);
+  --color-warning: #e65100;
+  --color-error: #c62828;
+  
+  /* UI Colors */
+  --color-background: #263238;
+  --color-surface: #37474f;
+  --color-surface-variant: #455a64;
+  --color-outline: #78909c;
+  
+  /* Text Colors */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b0bec5;
+  --color-text-on-primary: #ffffff;
+  --color-text-on-secondary: #ffffff;
+}
+
+/* Base Color Palette - Option 3: Underwater */
+:root[data-theme="underwater"] {
+  /* Primary Colors */
+  --color-mario-red: #ff5722;
+  --color-mario-blue: #00bcd4;
+  --color-mario-yellow: #ffeb3b;
+  --color-mario-green: #4caf50;
+  
+  /* Semantic Colors */
+  --color-primary: var(--color-mario-blue);
+  --color-secondary: var(--color-mario-red);
+  --color-accent: var(--color-mario-yellow);
+  --color-success: var(--color-mario-green);
+  --color-warning: #ff9800;
+  --color-error: #f44336;
+  
+  /* UI Colors */
+  --color-background: #006064;
+  --color-surface: #00838f;
+  --color-surface-variant: #0097a7;
+  --color-outline: #4dd0e1;
+  
+  /* Text Colors */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b2ebf2;
+  --color-text-on-primary: #ffffff;
+  --color-text-on-secondary: #ffffff;
+}
