@@ -84,6 +84,13 @@ STORYBOOK IMPLEMENTATION PATTERN
 - Checkmarks (✅) added to selected option story names only (not Overview) for visual progress tracking
 - Group names (Color Tokens, Typography Tokens) navigate to Overview by default
 
+CSS SCOPING FOR OVERVIEW STORIES
+- CRITICAL: When displaying multiple options in Overview, CSS custom properties MUST be scoped to prevent conflicts
+- Use unique container classes: `.button-container-${optionName}` instead of generic `.button-container`
+- All CSS selectors must be prefixed with the scoped container class to ensure proper isolation
+- Example: `.button-container-rounded-modern .btn` instead of just `.btn`
+- This prevents the last option's styles from overriding all previous options in multi-option displays
+
 NON-NEGOTIABLES
 - EXACTLY 3 options per decision.
 - AA contrast on all interactive text and primary body text; warn if not met.

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "currentPhase": "2.1",
+  "currentPhase": "2.2",
   "projectName": "Mario Typing Game",
   "theme": "Mario Bros Universe",
   "selections": {
@@ -111,7 +111,42 @@
         ]
       }
     },
-    "phase2": {},
+    "phase2": {
+      "buttons": {
+        "selected": {
+          "name": "Rounded Modern",
+          "theme": "rounded-modern",
+          "style": {
+            "borderRadius": "9999px",
+            "borderWidth": "0px",
+            "borderStyle": "none",
+            "shadow": "0 2px 8px rgba(0, 0, 0, 0.15)",
+            "shadowActive": "0 1px 4px rgba(0, 0, 0, 0.15)",
+            "focusRing": "2px solid #ffd700 with 2px offset"
+          },
+          "density": {
+            "paddingSm": "12px 24px",
+            "paddingBase": "16px 32px", 
+            "paddingLg": "20px 40px",
+            "minHeightSm": "44px",
+            "minHeightBase": "52px",
+            "minHeightLg": "64px"
+          }
+        },
+        "rejected": [
+          {
+            "name": "Classic Gaming",
+            "theme": "classic-gaming",
+            "reason": "User preferred modern pill-shaped buttons over arcade-style borders and shadows"
+          },
+          {
+            "name": "Pixel Sharp", 
+            "theme": "pixel-sharp",
+            "reason": "User preferred smooth modern design over sharp pixel-perfect retro aesthetic"
+          }
+        ]
+      }
+    },
     "phase3": {},
     "phase4": {}
   },
@@ -147,6 +182,14 @@
       "option": "Rounded Gaming",
       "timestamp": "2025-09-10T21:25:00.000Z",
       "userFeedback": "User chose option 2 - Rounded Gaming for modern gaming icons with balanced retro feel and contemporary usability"
+    },
+    {
+      "phase": "2.1",
+      "component": "button",
+      "action": "selected",
+      "option": "Rounded Modern",
+      "timestamp": "2025-09-10T21:35:00.000Z",
+      "userFeedback": "User chose option 2 - Rounded Modern for fully rounded pill-shaped buttons with elegant shadows and modern contemporary gaming feel"
     }
   ]
 }

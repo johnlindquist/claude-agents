@@ -1,0 +1,187 @@
+/* Mario Typing Game - Button Tokens */
+
+/* Button Option 1: Classic Gaming */
+:root[data-buttons="classic-gaming"] {
+  /* Button Shape */
+  --button-border-radius: 6px;
+  --button-border-width: 3px;
+  --button-border-style: solid;
+  --button-shadow: 0 4px 0 rgba(0, 0, 0, 0.2);
+  --button-shadow-active: 0 2px 0 rgba(0, 0, 0, 0.2);
+  
+  /* Button Density */
+  --button-padding-sm: 10px 20px;
+  --button-padding-base: 14px 28px;
+  --button-padding-lg: 18px 36px;
+  --button-min-height-sm: 40px;
+  --button-min-height-base: 48px;
+  --button-min-height-lg: 60px;
+  
+  /* Button Focus Ring */
+  --button-focus-ring-width: 3px;
+  --button-focus-ring-offset: 2px;
+  --button-focus-ring-color: var(--color-accent);
+  --button-focus-ring-style: solid;
+  
+  /* Primary Button */
+  --button-primary-bg: var(--color-primary);
+  --button-primary-bg-hover: #c41e3a;
+  --button-primary-bg-active: #a01729;
+  --button-primary-bg-disabled: #ffcccb;
+  --button-primary-border: var(--color-primary);
+  --button-primary-border-hover: #c41e3a;
+  --button-primary-border-active: #a01729;
+  --button-primary-border-disabled: #ffcccb;
+  --button-primary-text: var(--color-text-on-primary);
+  --button-primary-text-disabled: #999999;
+  
+  /* Secondary Button */
+  --button-secondary-bg: var(--color-surface);
+  --button-secondary-bg-hover: #f0f8ff;
+  --button-secondary-bg-active: #e1f5fe;
+  --button-secondary-bg-disabled: #f5f5f5;
+  --button-secondary-border: var(--color-primary);
+  --button-secondary-border-hover: #c41e3a;
+  --button-secondary-border-active: #a01729;
+  --button-secondary-border-disabled: #cccccc;
+  --button-secondary-text: var(--color-primary);
+  --button-secondary-text-hover: #c41e3a;
+  --button-secondary-text-active: #a01729;
+  --button-secondary-text-disabled: #999999;
+  
+  /* Accent Button */
+  --button-accent-bg: var(--color-accent);
+  --button-accent-bg-hover: #ffed4e;
+  --button-accent-bg-active: #ffe082;
+  --button-accent-bg-disabled: #fff8e1;
+  --button-accent-border: var(--color-accent);
+  --button-accent-border-hover: #ffed4e;
+  --button-accent-border-active: #ffe082;
+  --button-accent-border-disabled: #fff8e1;
+  --button-accent-text: #1a1a1a;
+  --button-accent-text-disabled: #999999;
+}
+
+/* Button Option 2: Rounded Modern */
+:root[data-buttons="rounded-modern"] {
+  /* Button Shape */
+  --button-border-radius: 9999px;
+  --button-border-width: 0px;
+  --button-border-style: none;
+  --button-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  --button-shadow-active: 0 1px 4px rgba(0, 0, 0, 0.15);
+  
+  /* Button Density */
+  --button-padding-sm: 12px 24px;
+  --button-padding-base: 16px 32px;
+  --button-padding-lg: 20px 40px;
+  --button-min-height-sm: 44px;
+  --button-min-height-base: 52px;
+  --button-min-height-lg: 64px;
+  
+  /* Button Focus Ring */
+  --button-focus-ring-width: 2px;
+  --button-focus-ring-offset: 2px;
+  --button-focus-ring-color: var(--color-accent);
+  --button-focus-ring-style: solid;
+  
+  /* Primary Button */
+  --button-primary-bg: var(--color-primary);
+  --button-primary-bg-hover: #c41e3a;
+  --button-primary-bg-active: #a01729;
+  --button-primary-bg-disabled: #ffcccb;
+  --button-primary-border: var(--color-primary);
+  --button-primary-border-hover: #c41e3a;
+  --button-primary-border-active: #a01729;
+  --button-primary-border-disabled: #ffcccb;
+  --button-primary-text: var(--color-text-on-primary);
+  --button-primary-text-disabled: #999999;
+  
+  /* Secondary Button */
+  --button-secondary-bg: var(--color-surface);
+  --button-secondary-bg-hover: #f8fafc;
+  --button-secondary-bg-active: #f1f5f9;
+  --button-secondary-bg-disabled: #f5f5f5;
+  --button-secondary-border: var(--color-outline);
+  --button-secondary-border-hover: var(--color-primary);
+  --button-secondary-border-active: #c41e3a;
+  --button-secondary-border-disabled: #cccccc;
+  --button-secondary-text: var(--color-text-primary);
+  --button-secondary-text-hover: var(--color-primary);
+  --button-secondary-text-active: #c41e3a;
+  --button-secondary-text-disabled: #999999;
+  
+  /* Accent Button */
+  --button-accent-bg: var(--color-accent);
+  --button-accent-bg-hover: #ffed4e;
+  --button-accent-bg-active: #ffe082;
+  --button-accent-bg-disabled: #fff8e1;
+  --button-accent-border: var(--color-accent);
+  --button-accent-border-hover: #ffed4e;
+  --button-accent-border-active: #ffe082;
+  --button-accent-border-disabled: #fff8e1;
+  --button-accent-text: #1a1a1a;
+  --button-accent-text-disabled: #999999;
+}
+
+/* Button Option 3: Pixel Sharp */
+:root[data-buttons="pixel-sharp"] {
+  /* Button Shape */
+  --button-border-radius: 0px;
+  --button-border-width: 3px;
+  --button-border-style: solid;
+  --button-shadow: 2px 2px 0 rgba(0, 0, 0, 0.3);
+  --button-shadow-active: 1px 1px 0 rgba(0, 0, 0, 0.3);
+  
+  /* Button Density */
+  --button-padding-sm: 8px 16px;
+  --button-padding-base: 12px 24px;
+  --button-padding-lg: 16px 32px;
+  --button-min-height-sm: 32px;
+  --button-min-height-base: 40px;
+  --button-min-height-lg: 48px;
+  
+  /* Button Focus Ring */
+  --button-focus-ring-width: 2px;
+  --button-focus-ring-offset: 0px;
+  --button-focus-ring-color: var(--color-accent);
+  --button-focus-ring-style: solid;
+  
+  /* Primary Button */
+  --button-primary-bg: var(--color-primary);
+  --button-primary-bg-hover: #c41e3a;
+  --button-primary-bg-active: #a01729;
+  --button-primary-bg-disabled: #ffcccb;
+  --button-primary-border: #8b0000;
+  --button-primary-border-hover: #660000;
+  --button-primary-border-active: #4d0000;
+  --button-primary-border-disabled: #cccccc;
+  --button-primary-text: var(--color-text-on-primary);
+  --button-primary-text-disabled: #999999;
+  
+  /* Secondary Button */
+  --button-secondary-bg: var(--color-surface);
+  --button-secondary-bg-hover: #f5f5f5;
+  --button-secondary-bg-active: #eeeeee;
+  --button-secondary-bg-disabled: #fafafa;
+  --button-secondary-border: var(--color-text-primary);
+  --button-secondary-border-hover: var(--color-primary);
+  --button-secondary-border-active: #c41e3a;
+  --button-secondary-border-disabled: #cccccc;
+  --button-secondary-text: var(--color-text-primary);
+  --button-secondary-text-hover: var(--color-primary);
+  --button-secondary-text-active: #c41e3a;
+  --button-secondary-text-disabled: #999999;
+  
+  /* Accent Button */
+  --button-accent-bg: var(--color-accent);
+  --button-accent-bg-hover: #ffed4e;
+  --button-accent-bg-active: #ffe082;
+  --button-accent-bg-disabled: #fff8e1;
+  --button-accent-border: #cc9900;
+  --button-accent-border-hover: #b8860b;
+  --button-accent-border-active: #9a7209;
+  --button-accent-border-disabled: #e6e6e6;
+  --button-accent-text: #1a1a1a;
+  --button-accent-text-disabled: #999999;
+}
