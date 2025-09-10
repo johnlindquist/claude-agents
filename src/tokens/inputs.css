@@ -1,0 +1,157 @@
+/* Mario Typing Game - Input Tokens */
+
+/* Input Option 1: Clean Modern */
+:root[data-inputs="clean-modern"] {
+  /* Input Shape */
+  --input-border-radius: 8px;
+  --input-border-width: 2px;
+  --input-border-style: solid;
+  
+  /* Input Sizing */
+  --input-padding-sm: 8px 12px;
+  --input-padding-base: 12px 16px;
+  --input-padding-lg: 16px 20px;
+  --input-min-height-sm: 36px;
+  --input-min-height-base: 44px;
+  --input-min-height-lg: 52px;
+  
+  /* Input Focus Ring */
+  --input-focus-ring-width: 2px;
+  --input-focus-ring-offset: 0px;
+  --input-focus-ring-color: var(--color-accent);
+  --input-focus-ring-style: solid;
+  
+  /* Input States */
+  --input-bg: var(--color-surface);
+  --input-bg-hover: #fafafa;
+  --input-bg-focus: var(--color-surface);
+  --input-bg-disabled: #f5f5f5;
+  --input-border: var(--color-outline);
+  --input-border-hover: var(--color-text-secondary);
+  --input-border-focus: var(--color-primary);
+  --input-border-error: var(--color-error);
+  --input-border-success: var(--color-success);
+  --input-border-disabled: #cccccc;
+  --input-text: var(--color-text-primary);
+  --input-text-placeholder: var(--color-text-secondary);
+  --input-text-disabled: #999999;
+  
+  /* Label */
+  --label-color: var(--color-text-primary);
+  --label-color-error: var(--color-error);
+  --label-color-disabled: #999999;
+  --label-font-size: var(--font-size-sm);
+  --label-font-weight: var(--font-weight-medium);
+  --label-margin-bottom: 6px;
+  
+  /* Helper Text */
+  --helper-color: var(--color-text-secondary);
+  --helper-color-error: var(--color-error);
+  --helper-color-success: var(--color-success);
+  --helper-font-size: var(--font-size-xs);
+  --helper-margin-top: 4px;
+}
+
+/* Input Option 2: Gaming Style */
+:root[data-inputs="gaming-style"] {
+  /* Input Shape */
+  --input-border-radius: 4px;
+  --input-border-width: 3px;
+  --input-border-style: solid;
+  
+  /* Input Sizing */
+  --input-padding-sm: 10px 14px;
+  --input-padding-base: 14px 18px;
+  --input-padding-lg: 18px 22px;
+  --input-min-height-sm: 40px;
+  --input-min-height-base: 48px;
+  --input-min-height-lg: 56px;
+  
+  /* Input Focus Ring */
+  --input-focus-ring-width: 3px;
+  --input-focus-ring-offset: 2px;
+  --input-focus-ring-color: var(--color-accent);
+  --input-focus-ring-style: solid;
+  
+  /* Input States */
+  --input-bg: var(--color-surface);
+  --input-bg-hover: #f8fafc;
+  --input-bg-focus: var(--color-surface);
+  --input-bg-disabled: #f0f0f0;
+  --input-border: var(--color-primary);
+  --input-border-hover: #c41e3a;
+  --input-border-focus: var(--color-accent);
+  --input-border-error: var(--color-error);
+  --input-border-success: var(--color-success);
+  --input-border-disabled: #cccccc;
+  --input-text: var(--color-text-primary);
+  --input-text-placeholder: var(--color-text-secondary);
+  --input-text-disabled: #999999;
+  
+  /* Label */
+  --label-color: var(--color-text-primary);
+  --label-color-error: var(--color-error);
+  --label-color-disabled: #999999;
+  --label-font-size: var(--font-size-sm);
+  --label-font-weight: var(--font-weight-semibold);
+  --label-margin-bottom: 8px;
+  
+  /* Helper Text */
+  --helper-color: var(--color-text-secondary);
+  --helper-color-error: var(--color-error);
+  --helper-color-success: var(--color-success);
+  --helper-font-size: var(--font-size-xs);
+  --helper-margin-top: 6px;
+}
+
+/* Input Option 3: Rounded Soft */
+:root[data-inputs="rounded-soft"] {
+  /* Input Shape */
+  --input-border-radius: 12px;
+  --input-border-width: 1px;
+  --input-border-style: solid;
+  
+  /* Input Sizing */
+  --input-padding-sm: 12px 16px;
+  --input-padding-base: 16px 20px;
+  --input-padding-lg: 20px 24px;
+  --input-min-height-sm: 40px;
+  --input-min-height-base: 48px;
+  --input-min-height-lg: 56px;
+  
+  /* Input Focus Ring */
+  --input-focus-ring-width: 2px;
+  --input-focus-ring-offset: 1px;
+  --input-focus-ring-color: var(--color-accent);
+  --input-focus-ring-style: solid;
+  
+  /* Input States */
+  --input-bg: var(--color-surface);
+  --input-bg-hover: #fafafa;
+  --input-bg-focus: var(--color-surface);
+  --input-bg-disabled: #f8f8f8;
+  --input-border: #e0e0e0;
+  --input-border-hover: #d0d0d0;
+  --input-border-focus: var(--color-primary);
+  --input-border-error: var(--color-error);
+  --input-border-success: var(--color-success);
+  --input-border-disabled: #e8e8e8;
+  --input-text: var(--color-text-primary);
+  --input-text-placeholder: var(--color-text-secondary);
+  --input-text-disabled: #999999;
+  
+  /* Label */
+  --label-color: var(--color-text-primary);
+  --label-color-error: var(--color-error);
+  --label-color-disabled: #999999;
+  --label-font-size: var(--font-size-sm);
+  --label-font-weight: var(--font-weight-medium);
+  --label-margin-bottom: 6px;
+  
+  /* Helper Text */
+  --helper-color: var(--color-text-secondary);
+  --helper-color-error: var(--color-error);
+  --helper-color-success: var(--color-success);
+  --helper-font-size: var(--font-size-xs);
+  --helper-margin-top: 4px;
+}

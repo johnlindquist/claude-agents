@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "currentPhase": "2.2",
+  "currentPhase": "3.1",
   "projectName": "Mario Typing Game",
   "theme": "Mario Bros Universe",
   "selections": {
@@ -145,6 +145,44 @@
             "reason": "User preferred smooth modern design over sharp pixel-perfect retro aesthetic"
           }
         ]
+      },
+      "inputs": {
+        "selected": {
+          "name": "Clean Modern",
+          "theme": "clean-modern",
+          "style": {
+            "borderRadius": "8px",
+            "borderWidth": "2px",
+            "borderStyle": "solid",
+            "focusRing": "2px solid #ffd700 with 0px offset"
+          },
+          "sizing": {
+            "paddingSm": "8px 12px",
+            "paddingBase": "12px 16px",
+            "paddingLg": "16px 20px",
+            "minHeightSm": "36px",
+            "minHeightBase": "44px", 
+            "minHeightLg": "52px"
+          },
+          "typography": {
+            "fontFamily": "Inconsolata (monospace for inputs)",
+            "labelSize": "0.875rem",
+            "labelWeight": "500",
+            "helperSize": "0.75rem"
+          }
+        },
+        "rejected": [
+          {
+            "name": "Gaming Style",
+            "theme": "gaming-style",
+            "reason": "User preferred clean minimal approach over bold gaming borders and vibrant colors"
+          },
+          {
+            "name": "Rounded Soft",
+            "theme": "rounded-soft", 
+            "reason": "User preferred clean modern design over rounded style that matches button selection"
+          }
+        ]
       }
     },
     "phase3": {},
@@ -190,6 +228,14 @@
       "option": "Rounded Modern",
       "timestamp": "2025-09-10T21:35:00.000Z",
       "userFeedback": "User chose option 2 - Rounded Modern for fully rounded pill-shaped buttons with elegant shadows and modern contemporary gaming feel"
+    },
+    {
+      "phase": "2.2",
+      "component": "input",
+      "action": "selected",
+      "option": "Clean Modern",
+      "timestamp": "2025-09-10T21:45:00.000Z",
+      "userFeedback": "User chose option 1 - Clean Modern for minimal inputs with subtle borders and smooth interactions, balancing professionalism with gaming appeal"
     }
   ]
 }
