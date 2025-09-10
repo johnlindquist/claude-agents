@@ -1,0 +1,255 @@
+/* Mario Typing Game - Marketing/Home Page Tokens */
+
+/* Marketing Option 1: Classic Gaming Hero */
+:root[data-marketing="classic-gaming"] {
+  /* Hero Section */
+  --hero-padding: 80px 24px;
+  --hero-min-height: 600px;
+  --hero-gap: 48px;
+  --hero-content-max-width: 800px;
+  
+  /* Hero Typography */
+  --hero-title-font: var(--font-family-display);
+  --hero-title-size: var(--font-size-5xl);
+  --hero-title-color: var(--color-primary);
+  --hero-title-line-height: 1.2;
+  --hero-subtitle-font: var(--font-family-body);
+  --hero-subtitle-size: var(--font-size-xl);
+  --hero-subtitle-color: var(--color-text-secondary);
+  
+  /* Hero Layout */
+  --hero-layout: column;
+  --hero-text-align: center;
+  --hero-cta-gap: 24px;
+  --hero-image-size: 300px;
+  
+  /* Hero Colors */
+  --hero-bg: linear-gradient(135deg, var(--color-background) 0%, #b3d9ff 100%);
+  --hero-overlay: none;
+  
+  /* Features Section */
+  --features-padding: 80px 24px;
+  --features-gap: 48px;
+  --features-grid: repeat(auto-fit, minmax(300px, 1fr));
+  --features-card-padding: 32px;
+  --features-card-border-radius: 12px;
+  --features-card-border: 3px solid var(--color-primary);
+  --features-card-shadow: 0 4px 0 rgba(0, 0, 0, 0.2);
+  --features-card-bg: var(--color-surface);
+  
+  /* Features Typography */
+  --features-title-font: var(--font-family-display);
+  --features-title-size: var(--font-size-3xl);
+  --features-title-color: var(--color-primary);
+  --features-card-title-size: var(--font-size-lg);
+  --features-card-text-size: var(--font-size-base);
+  
+  /* CTA Section */
+  --cta-padding: 80px 24px;
+  --cta-bg: var(--color-primary);
+  --cta-text-color: var(--color-text-on-primary);
+  --cta-border-radius: 16px;
+  --cta-margin: 0 24px;
+  
+  /* Responsive */
+  --hero-mobile-padding: 60px 20px;
+  --hero-mobile-title-size: var(--font-size-3xl);
+  --features-mobile-padding: 60px 20px;
+  --features-mobile-grid: 1fr;
+}
+
+/* Marketing Option 2: Modern Minimalist */
+:root[data-marketing="modern-minimalist"] {
+  /* Hero Section */
+  --hero-padding: 120px 48px;
+  --hero-min-height: 80vh;
+  --hero-gap: 64px;
+  --hero-content-max-width: 600px;
+  
+  /* Hero Typography */
+  --hero-title-font: var(--font-family-display);
+  --hero-title-size: var(--font-size-4xl);
+  --hero-title-color: var(--color-text-primary);
+  --hero-title-line-height: 1.3;
+  --hero-subtitle-font: var(--font-family-body);
+  --hero-subtitle-size: var(--font-size-lg);
+  --hero-subtitle-color: var(--color-text-secondary);
+  
+  /* Hero Layout */
+  --hero-layout: column;
+  --hero-text-align: center;
+  --hero-cta-gap: 32px;
+  --hero-image-size: 400px;
+  
+  /* Hero Colors */
+  --hero-bg: var(--color-surface);
+  --hero-overlay: none;
+  
+  /* Features Section */
+  --features-padding: 120px 48px;
+  --features-gap: 80px;
+  --features-grid: repeat(auto-fit, minmax(350px, 1fr));
+  --features-card-padding: 48px;
+  --features-card-border-radius: 16px;
+  --features-card-border: none;
+  --features-card-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --features-card-bg: var(--color-surface);
+  
+  /* Features Typography */
+  --features-title-font: var(--font-family-display);
+  --features-title-size: var(--font-size-3xl);
+  --features-title-color: var(--color-text-primary);
+  --features-card-title-size: var(--font-size-xl);
+  --features-card-text-size: var(--font-size-base);
+  
+  /* CTA Section */
+  --cta-padding: 120px 48px;
+  --cta-bg: var(--color-background);
+  --cta-text-color: var(--color-text-primary);
+  --cta-border-radius: 24px;
+  --cta-margin: 0 48px;
+  
+  /* Responsive */
+  --hero-mobile-padding: 80px 24px;
+  --hero-mobile-title-size: var(--font-size-3xl);
+  --features-mobile-padding: 80px 24px;
+  --features-mobile-grid: 1fr;
+}
+
+/* Marketing Option 3: Playful Interactive */
+:root[data-marketing="playful-interactive"] {
+  /* Hero Section */
+  --hero-padding: 60px 20px;
+  --hero-min-height: 500px;
+  --hero-gap: 32px;
+  --hero-content-max-width: 900px;
+  
+  /* Hero Typography */
+  --hero-title-font: var(--font-family-display);
+  --hero-title-size: var(--font-size-4xl);
+  --hero-title-color: var(--color-primary);
+  --hero-title-line-height: 1.1;
+  --hero-subtitle-font: var(--font-family-body);
+  --hero-subtitle-size: var(--font-size-base);
+  --hero-subtitle-color: var(--color-text-primary);
+  
+  /* Hero Layout */
+  --hero-layout: row;
+  --hero-text-align: left;
+  --hero-cta-gap: 16px;
+  --hero-image-size: 250px;
+  
+  /* Hero Colors */
+  --hero-bg: linear-gradient(45deg, var(--color-accent) 0%, var(--color-primary) 100%);
+  --hero-overlay: rgba(255, 255, 255, 0.9);
+  
+  /* Features Section */
+  --features-padding: 60px 20px;
+  --features-gap: 32px;
+  --features-grid: repeat(auto-fit, minmax(250px, 1fr));
+  --features-card-padding: 24px;
+  --features-card-border-radius: 8px;
+  --features-card-border: 2px solid var(--color-primary);
+  --features-card-shadow: 0 2px 0 rgba(0, 0, 0, 0.2);
+  --features-card-bg: var(--color-surface);
+  
+  /* Features Typography */
+  --features-title-font: var(--font-family-display);
+  --features-title-size: var(--font-size-2xl);
+  --features-title-color: var(--color-primary);
+  --features-card-title-size: var(--font-size-base);
+  --features-card-text-size: var(--font-size-sm);
+  
+  /* CTA Section */
+  --cta-padding: 60px 20px;
+  --cta-bg: var(--color-accent);
+  --cta-text-color: var(--color-text-primary);
+  --cta-border-radius: 12px;
+  --cta-margin: 0 20px;
+  
+  /* Responsive */
+  --hero-mobile-padding: 40px 16px;
+  --hero-mobile-title-size: var(--font-size-2xl);
+  --hero-mobile-layout: column;
+  --hero-mobile-text-align: center;
+  --features-mobile-padding: 40px 16px;
+  --features-mobile-grid: 1fr;
+}
+
+/* Common Marketing Elements */
+:root {
+  /* Button Enhancements for Marketing */
+  --marketing-btn-primary-bg: var(--color-primary);
+  --marketing-btn-primary-text: var(--color-text-on-primary);
+  --marketing-btn-primary-hover: #c41e3a;
+  --marketing-btn-secondary-bg: transparent;
+  --marketing-btn-secondary-text: var(--color-primary);
+  --marketing-btn-secondary-border: 2px solid var(--color-primary);
+  --marketing-btn-secondary-hover: var(--color-primary);
+  
+  /* Stats/Numbers */
+  --marketing-stat-font: var(--font-family-display);
+  --marketing-stat-size: var(--font-size-4xl);
+  --marketing-stat-color: var(--color-accent);
+  --marketing-stat-label-size: var(--font-size-sm);
+  --marketing-stat-label-color: var(--color-text-secondary);
+  
+  /* Testimonials */
+  --marketing-testimonial-padding: 32px;
+  --marketing-testimonial-border-radius: 12px;
+  --marketing-testimonial-bg: var(--color-surface);
+  --marketing-testimonial-border: 1px solid var(--color-outline);
+  --marketing-testimonial-quote-size: var(--font-size-lg);
+  --marketing-testimonial-author-size: var(--font-size-sm);
+  
+  /* Animations */
+  --marketing-hover-transform: translateY(-4px);
+  --marketing-hover-scale: scale(1.05);
+  --marketing-transition: all 0.3s ease;
+  --marketing-bounce-duration: 2s;
+  
+  /* Icons & Decorations */
+  --marketing-icon-size: 48px;
+  --marketing-icon-color: var(--color-accent);
+  --marketing-decoration-size: 24px;
+  --marketing-decoration-opacity: 0.1;
+}
+
+/* Marketing Responsive Utilities */
+@media (max-width: 768px) {
+  :root[data-marketing="classic-gaming"] {
+    --hero-padding: var(--hero-mobile-padding);
+    --hero-title-size: var(--hero-mobile-title-size);
+    --features-padding: var(--features-mobile-padding);
+    --features-grid: var(--features-mobile-grid);
+    --hero-image-size: 200px;
+  }
+  
+  :root[data-marketing="modern-minimalist"] {
+    --hero-padding: var(--hero-mobile-padding);
+    --hero-title-size: var(--hero-mobile-title-size);
+    --features-padding: var(--features-mobile-padding);
+    --features-grid: var(--features-mobile-grid);
+    --hero-image-size: 250px;
+  }
+  
+  :root[data-marketing="playful-interactive"] {
+    --hero-padding: var(--hero-mobile-padding);
+    --hero-title-size: var(--hero-mobile-title-size);
+    --hero-layout: var(--hero-mobile-layout);
+    --hero-text-align: var(--hero-mobile-text-align);
+    --features-padding: var(--features-mobile-padding);
+    --features-grid: var(--features-mobile-grid);
+    --hero-image-size: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --marketing-stat-size: var(--font-size-3xl);
+    --marketing-icon-size: 32px;
+    --features-card-padding: 20px;
+    --hero-gap: 24px;
+    --features-gap: 24px;
+  }
+}

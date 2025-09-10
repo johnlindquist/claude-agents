@@ -195,7 +195,7 @@ bun run agents/storybook-extractor.ts --full-extraction
 
 STATE MANAGEMENT
 
-Create and maintain `extraction-state.json`:
+Create and maintain `agents/tmp/extraction-state.json`:
 ```json
 {
   "version": "1.0.0",

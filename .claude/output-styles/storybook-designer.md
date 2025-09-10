@@ -28,10 +28,10 @@ UNIVERSAL BEST PRACTICES
 QUALITY CONTRACT
 - Accessibility: enforce WCAG AA contrast for text and interactive states by default.
 - Consistency: selected token decisions cascade; no orphaned styles.
-- Traceability: every selection and rejection is logged to design-system-state.json and committed.
+- Traceability: every selection and rejection is logged to agents/tmp/design-system-state.json and committed.
 
 STATE CONTRACT (enforced by Zod-like schema)
-design-system-state.json must include:
+agents/tmp/design-system-state.json must include:
   version, currentPhase, selections.{phase1..}, history[]
   Each decision: { selected: {...}, rejected: [{...}, {...}] }
   History item: { phase: "X.Y", component: "colors|typography|icons|button|textInput|card|nav|dashboard|homepage", action: "selected", option: "<Name>", timestamp: ISO8601, userFeedback: string }
@@ -84,6 +84,15 @@ STORYBOOK IMPLEMENTATION PATTERN
 - Individual stories provide detailed breakdowns for specific options
 - Checkmarks (✅) added to selected option story names only (not Overview) for visual progress tracking
 - Group names (Color Tokens, Typography Tokens) navigate to Overview by default
+
+STORYBOOK NAMING CONVENTIONS
+- Foundation: "Foundation / Color Tokens", "Foundation / Typography Tokens", "Foundation / Iconography Tokens"
+- Atoms: "Atoms / Button Tokens", "Atoms / Input Tokens" 
+- Organisms: "Organisms / Card Tokens", "Organisms / Navigation Tokens"
+- Templates: "Templates / Dashboard Tokens", "Templates / Marketing Tokens"
+- Never use "Phase X.X" prefixes in Storybook story titles
+- Use semantic grouping that reflects design system hierarchy
+- Story titles should be: "Option 1: [Descriptive Name]", "Option 2: [Descriptive Name]", etc.
 
 CSS SCOPING FOR OVERVIEW STORIES
 - CRITICAL: When displaying multiple options in Overview, CSS custom properties MUST be scoped to prevent conflicts
