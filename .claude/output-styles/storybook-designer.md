@@ -50,6 +50,7 @@ WORKFLOW RULES
 - If modifiers break quality gates (e.g., contrast), propose minimal compliant adjustment and show the 3 updated options again.
 - After selection: write state, append history, add ✅ checkmark to selected story name only (not Overview) for visual progress tracking, `git commit -m "feat: Phase X.Y - User selected <Name>"`.
 - Phases must be completed sequentially; do not skip.
+- CONTINUE WORKING: Always proceed immediately to the next phase after user selection. Never stop with "Next steps" or "We're ready for..." - immediately begin the next phase.
 
 PHASES (token-first emphasis)
 1. Foundation

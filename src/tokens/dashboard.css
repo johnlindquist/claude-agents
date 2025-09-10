@@ -1,0 +1,221 @@
+/* Mario Typing Game - Dashboard Template Tokens */
+
+/* Dashboard Option 1: Gaming Grid Layout */
+:root[data-dashboard="gaming-grid"] {
+  /* Grid Layout */
+  --dashboard-container-padding: 24px;
+  --dashboard-grid-columns: repeat(auto-fit, minmax(320px, 1fr));
+  --dashboard-grid-gap: 24px;
+  --dashboard-main-gap: 32px;
+  
+  /* Layout Areas */
+  --dashboard-header-height: 80px;
+  --dashboard-sidebar-width: 280px;
+  --dashboard-content-padding: 32px;
+  
+  /* Card Grid */
+  --dashboard-card-grid: repeat(auto-fill, minmax(300px, 1fr));
+  --dashboard-card-gap: 20px;
+  --dashboard-card-min-height: 200px;
+  
+  /* Colors */
+  --dashboard-bg: var(--color-background);
+  --dashboard-content-bg: var(--color-surface);
+  --dashboard-header-bg: var(--color-surface);
+  --dashboard-header-border: var(--color-primary);
+  --dashboard-sidebar-bg: var(--color-surface-variant);
+  
+  /* Spacing */
+  --dashboard-section-gap: 40px;
+  --dashboard-widget-gap: 24px;
+  --dashboard-stat-gap: 16px;
+  
+  /* Typography */
+  --dashboard-title-font: var(--font-family-display);
+  --dashboard-title-size: var(--font-size-3xl);
+  --dashboard-title-color: var(--color-primary);
+  --dashboard-section-title-size: var(--font-size-xl);
+  --dashboard-label-size: var(--font-size-sm);
+  
+  /* Stats Cards */
+  --dashboard-stat-padding: 24px;
+  --dashboard-stat-border-radius: 12px;
+  --dashboard-stat-border-width: 3px;
+  --dashboard-stat-border-style: solid;
+  --dashboard-stat-shadow: 0 4px 0 rgba(0, 0, 0, 0.2);
+  
+  /* Progress Bars */
+  --dashboard-progress-height: 12px;
+  --dashboard-progress-radius: 6px;
+  --dashboard-progress-bg: #e0e0e0;
+  --dashboard-progress-fill: var(--color-accent);
+  
+  /* Charts/Graphs */
+  --dashboard-chart-height: 300px;
+  --dashboard-chart-bg: var(--color-surface);
+  --dashboard-chart-border: var(--color-outline);
+}
+
+/* Dashboard Option 2: Focus Mode */
+:root[data-dashboard="focus-mode"] {
+  /* Grid Layout */
+  --dashboard-container-padding: 40px;
+  --dashboard-grid-columns: 1fr;
+  --dashboard-grid-gap: 40px;
+  --dashboard-main-gap: 48px;
+  
+  /* Layout Areas */
+  --dashboard-header-height: 60px;
+  --dashboard-sidebar-width: 0px;
+  --dashboard-content-padding: 48px;
+  
+  /* Card Grid */
+  --dashboard-card-grid: repeat(auto-fit, minmax(400px, 1fr));
+  --dashboard-card-gap: 32px;
+  --dashboard-card-min-height: 240px;
+  
+  /* Colors */
+  --dashboard-bg: var(--color-background);
+  --dashboard-content-bg: var(--color-surface);
+  --dashboard-header-bg: transparent;
+  --dashboard-header-border: transparent;
+  --dashboard-sidebar-bg: transparent;
+  
+  /* Spacing */
+  --dashboard-section-gap: 56px;
+  --dashboard-widget-gap: 40px;
+  --dashboard-stat-gap: 24px;
+  
+  /* Typography */
+  --dashboard-title-font: var(--font-family-display);
+  --dashboard-title-size: var(--font-size-4xl);
+  --dashboard-title-color: var(--color-primary);
+  --dashboard-section-title-size: var(--font-size-2xl);
+  --dashboard-label-size: var(--font-size-base);
+  
+  /* Stats Cards */
+  --dashboard-stat-padding: 32px;
+  --dashboard-stat-border-radius: 16px;
+  --dashboard-stat-border-width: 0px;
+  --dashboard-stat-border-style: none;
+  --dashboard-stat-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  
+  /* Progress Bars */
+  --dashboard-progress-height: 16px;
+  --dashboard-progress-radius: 8px;
+  --dashboard-progress-bg: #f0f0f0;
+  --dashboard-progress-fill: var(--color-accent);
+  
+  /* Charts/Graphs */
+  --dashboard-chart-height: 400px;
+  --dashboard-chart-bg: var(--color-surface);
+  --dashboard-chart-border: transparent;
+}
+
+/* Dashboard Option 3: Compact Arcade */
+:root[data-dashboard="compact-arcade"] {
+  /* Grid Layout */
+  --dashboard-container-padding: 16px;
+  --dashboard-grid-columns: repeat(auto-fit, minmax(280px, 1fr));
+  --dashboard-grid-gap: 16px;
+  --dashboard-main-gap: 20px;
+  
+  /* Layout Areas */
+  --dashboard-header-height: 64px;
+  --dashboard-sidebar-width: 240px;
+  --dashboard-content-padding: 20px;
+  
+  /* Card Grid */
+  --dashboard-card-grid: repeat(auto-fill, minmax(240px, 1fr));
+  --dashboard-card-gap: 16px;
+  --dashboard-card-min-height: 160px;
+  
+  /* Colors */
+  --dashboard-bg: var(--color-background);
+  --dashboard-content-bg: var(--color-surface);
+  --dashboard-header-bg: var(--color-surface);
+  --dashboard-header-border: var(--color-primary);
+  --dashboard-sidebar-bg: var(--color-surface-variant);
+  
+  /* Spacing */
+  --dashboard-section-gap: 24px;
+  --dashboard-widget-gap: 16px;
+  --dashboard-stat-gap: 12px;
+  
+  /* Typography */
+  --dashboard-title-font: var(--font-family-display);
+  --dashboard-title-size: var(--font-size-2xl);
+  --dashboard-title-color: var(--color-primary);
+  --dashboard-section-title-size: var(--font-size-lg);
+  --dashboard-label-size: var(--font-size-xs);
+  
+  /* Stats Cards */
+  --dashboard-stat-padding: 16px;
+  --dashboard-stat-border-radius: 8px;
+  --dashboard-stat-border-width: 2px;
+  --dashboard-stat-border-style: solid;
+  --dashboard-stat-shadow: 0 2px 0 rgba(0, 0, 0, 0.2);
+  
+  /* Progress Bars */
+  --dashboard-progress-height: 8px;
+  --dashboard-progress-radius: 4px;
+  --dashboard-progress-bg: #e0e0e0;
+  --dashboard-progress-fill: var(--color-accent);
+  
+  /* Charts/Graphs */
+  --dashboard-chart-height: 200px;
+  --dashboard-chart-bg: var(--color-surface);
+  --dashboard-chart-border: var(--color-outline);
+}
+
+/* Common Dashboard Elements */
+:root {
+  /* Empty States */
+  --dashboard-empty-icon-size: 64px;
+  --dashboard-empty-icon-color: var(--color-text-secondary);
+  --dashboard-empty-text-color: var(--color-text-secondary);
+  --dashboard-empty-action-color: var(--color-primary);
+  
+  /* Loading States */
+  --dashboard-skeleton-bg: #f0f0f0;
+  --dashboard-skeleton-shine: linear-gradient(90deg, transparent, rgba(255,255,255,0.6), transparent);
+  --dashboard-loading-duration: 1.5s;
+  
+  /* Interactive States */
+  --dashboard-hover-transform: translateY(-2px);
+  --dashboard-active-transform: translateY(0px);
+  --dashboard-transition: all 0.2s ease;
+  
+  /* Responsive Breakpoints */
+  --dashboard-breakpoint-sm: 640px;
+  --dashboard-breakpoint-md: 768px;
+  --dashboard-breakpoint-lg: 1024px;
+  --dashboard-breakpoint-xl: 1280px;
+}
+
+/* Dashboard Responsive Utilities */
+@media (max-width: 768px) {
+  :root[data-dashboard="gaming-grid"] {
+    --dashboard-container-padding: 16px;
+    --dashboard-grid-gap: 16px;
+    --dashboard-content-padding: 20px;
+    --dashboard-card-gap: 16px;
+    --dashboard-sidebar-width: 0px;
+  }
+  
+  :root[data-dashboard="focus-mode"] {
+    --dashboard-container-padding: 24px;
+    --dashboard-grid-gap: 24px;
+    --dashboard-content-padding: 24px;
+    --dashboard-card-gap: 20px;
+    --dashboard-title-size: var(--font-size-3xl);
+  }
+  
+  :root[data-dashboard="compact-arcade"] {
+    --dashboard-container-padding: 12px;
+    --dashboard-grid-gap: 12px;
+    --dashboard-content-padding: 16px;
+    --dashboard-card-gap: 12px;
+    --dashboard-sidebar-width: 0px;
+  }
+}
