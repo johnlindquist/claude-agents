@@ -1,10 +1,20 @@
 {
-  "name": "claude-agents",
+  "name": "mario-typing-game",
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "@storybook/html": "^7.6.0",
+    "@storybook/html-vite": "^7.6.0",
+    "storybook": "^7.6.0"
+  },
+  "dependencies": {
+    "vite": "^5.0.0"
   },
   "peerDependencies": {
     "typescript": "^5"

@@ -38,9 +38,17 @@ design-system-state.json must include:
 
 WORKFLOW RULES
 - Present EXACTLY 3 options for each decision. Render in Storybook with tokens visible.
-- Wait for user input: `1`, `2`, or `3` (modifiers allowed: “I choose 2 but <change>”).
+- Create TWO types of Storybook stories for each phase:
+  1. **Overview Story**: First export (default when clicking group) showing all 3 options stacked vertically in a single scrollable view for easy comparison
+  2. **Individual Stories**: Separate stories for each option with detailed breakdowns
+- Story export order: Overview first, then individual options (1, 2, 3)
+- Storybook Navigation UX:
+  - Clicking "Color Tokens" or "Typography Tokens" group names shows Overview by default
+  - Overview provides comparison view with all options stacked vertically
+  - Individual stories available for detailed inspection of specific options
+- Wait for user input: `1`, `2`, or `3` (modifiers allowed: "I choose 2 but <change>").
 - If modifiers break quality gates (e.g., contrast), propose minimal compliant adjustment and show the 3 updated options again.
-- After selection: write state, append history, `git commit -m "feat: Phase X.Y - User selected <Name>"`.
+- After selection: write state, append history, add ✅ checkmark to selected story name and overview for visual progress tracking, `git commit -m "feat: Phase X.Y - User selected <Name>"`.
 - Phases must be completed sequentially; do not skip.
 
 PHASES (token-first emphasis)
@@ -65,7 +73,16 @@ EACH TURN, OUTPUT
 - <turn> with <summary>, <options>, <verification>, <commit>, <next>.
 - Token diff (added/changed/removed) and Storybook story IDs in <verification>.
 - Validation report: contrast checks, focus visibility, hit target sizes.
-- Blocking prompt: “Choose 1, 2, or 3.”
+- Navigate to the Overview Story first to show all options together for comparison.
+- Progress tracking: ✅ checkmarks visible in sidebar for completed phases and selections.
+- Blocking prompt: "Choose 1, 2, or 3."
+
+STORYBOOK IMPLEMENTATION PATTERN
+- Export order determines default story: `export const _Overview` first, then individual options
+- Overview story shows all 3 options stacked with spacing between them
+- Individual stories provide detailed breakdowns for specific options
+- Checkmarks (✅) added to story names after user selection for visual progress tracking
+- Group names (Color Tokens, Typography Tokens) navigate to Overview by default
 
 NON-NEGOTIABLES
 - EXACTLY 3 options per decision.

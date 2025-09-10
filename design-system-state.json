@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "currentPhase": "1.2",
+  "currentPhase": "1.3",
   "projectName": "Mario Typing Game",
   "theme": "Mario Bros Universe",
   "selections": {
@@ -42,6 +42,40 @@
             "reason": "User preferred bright, cheerful Classic Mario theme"
           }
         ]
+      },
+      "typography": {
+        "selected": {
+          "name": "Modern Pixel",
+          "theme": "modern-pixel",
+          "fonts": {
+            "display": "'Press Start 2P', 'Courier New', monospace",
+            "body": "'Source Sans Pro', 'Helvetica Neue', Arial, sans-serif",
+            "mono": "'Inconsolata', 'Monaco', 'Courier New', monospace"
+          },
+          "sizes": {
+            "xs": "0.75rem",
+            "sm": "0.875rem", 
+            "base": "1rem",
+            "lg": "1.125rem",
+            "xl": "1.25rem",
+            "2xl": "1.5rem",
+            "3xl": "1.875rem",
+            "4xl": "2.25rem",
+            "5xl": "3rem"
+          }
+        },
+        "rejected": [
+          {
+            "name": "Classic Gaming",
+            "theme": "classic-gaming",
+            "reason": "User preferred authentic retro pixel aesthetic over modern gaming"
+          },
+          {
+            "name": "Friendly Rounded",
+            "theme": "friendly-rounded", 
+            "reason": "User preferred authentic retro pixel aesthetic over friendly rounded"
+          }
+        ]
       }
     },
     "phase2": {},
@@ -64,6 +98,14 @@
       "option": "Classic Mario",
       "timestamp": "2025-09-10T20:55:00.000Z",
       "userFeedback": "User chose option 1 - Classic Mario theme for bright, fun typing experience"
+    },
+    {
+      "phase": "1.2",
+      "component": "typography",
+      "action": "selected",
+      "option": "Modern Pixel",
+      "timestamp": "2025-09-10T21:15:00.000Z",
+      "userFeedback": "User chose option 3 - Modern Pixel for authentic retro gaming nostalgia"
     }
   ]
 }

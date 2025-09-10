@@ -168,8 +168,40 @@ const createThemePreview = (theme: string, title: string, description: string) =
   </div>
 `;
 
+export const _Overview: Story = {
+  name: 'Overview',
+  render: () => `
+    <div style="padding: 16px;">
+      <h2 style="margin: 0 0 24px 0; text-align: center; font-size: 2rem; color: #212121;">Color Theme Options Comparison</h2>
+      <p style="margin: 0 0 32px 0; text-align: center; color: #757575; max-width: 600px; margin-left: auto; margin-right: auto;">Choose the color theme that best fits your Mario typing game. Each theme has been designed for optimal contrast and accessibility.</p>
+      
+      ${createThemePreview(
+        'classic',
+        'Option 1: Classic Mario',
+        'Bright, cheerful colors inspired by the original Super Mario Bros. Perfect for a fun, nostalgic typing experience with high contrast and accessibility.'
+      )}
+      
+      <div style="margin: 32px 0;"></div>
+      
+      ${createThemePreview(
+        'dark-world',
+        'Option 2: Dark World',
+        'Darker, more intense colors inspired by underground and castle levels. Great for focused typing sessions with reduced eye strain.'
+      )}
+      
+      <div style="margin: 32px 0;"></div>
+      
+      ${createThemePreview(
+        'underwater',
+        'Option 3: Underwater',
+        'Cool blue tones inspired by underwater levels. Calming and immersive for extended typing practice sessions.'
+      )}
+    </div>
+  `,
+};
+
 export const Option1_Classic: Story = {
-  name: '1. Classic Mario',
+  name: '✅ 1. Classic Mario',
   render: () => createThemePreview(
     'classic',
     'Option 1: Classic Mario',
