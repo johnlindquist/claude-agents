@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "mcp__playwright__navigate",
+      "mcp__playwright__open",
+      "mcp__playwright__click",
+      "mcp__playwright__type",
+      "mcp__playwright__press",
+      "mcp__playwright__wait_for",
+      "mcp__playwright__screenshot",
+      "mcp__playwright__snapshot",
+      "mcp__playwright__evaluate",
+      "mcp__playwright__fill_form",
+      "gh"
+    ]
+  },
+  "outputStyle": "feature-agent",
+  "environment": {
+    "trackProgress": true,
+    "autoCommit": false,
+    "testFirst": false,
+    "verboseLogging": true
+  }
+}

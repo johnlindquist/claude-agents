@@ -1,0 +1,147 @@
+/* Mario Typing Game - Navigation Tokens */
+
+/* Navigation Option 1: Gaming Header Nav */
+:root[data-navigation="gaming-header"] {
+  /* Navigation Layout */
+  --nav-height: 64px;
+  --nav-padding: 0 24px;
+  --nav-gap: 16px;
+  --nav-item-padding: 12px 20px;
+  --nav-item-gap: 8px;
+  
+  /* Navigation Shape */
+  --nav-border-radius: 8px;
+  --nav-item-border-radius: 9999px;
+  --nav-border-width: 3px;
+  --nav-border-style: solid;
+  
+  /* Navigation Colors */
+  --nav-bg: var(--color-surface);
+  --nav-bg-hover: #fff8f0;
+  --nav-border: var(--color-primary);
+  --nav-border-hover: #c41e3a;
+  --nav-item-bg: transparent;
+  --nav-item-bg-hover: var(--color-accent);
+  --nav-item-bg-active: var(--color-primary);
+  --nav-item-text: var(--color-text-primary);
+  --nav-item-text-hover: var(--color-text-primary);
+  --nav-item-text-active: var(--color-text-on-primary);
+  
+  /* Navigation Elevation */
+  --nav-shadow: 0 4px 0 rgba(0, 0, 0, 0.2);
+  --nav-shadow-hover: 0 6px 0 rgba(0, 0, 0, 0.25);
+  
+  /* Logo/Brand */
+  --nav-logo-size: 40px;
+  --nav-brand-text: var(--font-family-display);
+  --nav-brand-size: var(--font-size-xl);
+  --nav-brand-color: var(--color-primary);
+  
+  /* Icons */
+  --nav-icon-size: var(--icon-size-sm);
+  --nav-icon-color: var(--color-text-secondary);
+  --nav-icon-color-active: var(--color-accent);
+}
+
+/* Navigation Option 2: Side Panel Dashboard */
+:root[data-navigation="side-panel"] {
+  /* Navigation Layout */
+  --nav-width: 280px;
+  --nav-padding: 24px;
+  --nav-gap: 8px;
+  --nav-item-padding: 16px;
+  --nav-item-gap: 12px;
+  --nav-section-gap: 32px;
+  
+  /* Navigation Shape */
+  --nav-border-radius: 0px;
+  --nav-item-border-radius: 8px;
+  --nav-section-border-radius: 12px;
+  --nav-border-width: 0px;
+  --nav-border-style: none;
+  
+  /* Navigation Colors */
+  --nav-bg: var(--color-surface-variant);
+  --nav-bg-hover: var(--color-surface);
+  --nav-border: transparent;
+  --nav-border-hover: transparent;
+  --nav-item-bg: transparent;
+  --nav-item-bg-hover: var(--color-surface);
+  --nav-item-bg-active: var(--color-primary);
+  --nav-item-text: var(--color-text-primary);
+  --nav-item-text-hover: var(--color-text-primary);
+  --nav-item-text-active: var(--color-text-on-primary);
+  --nav-section-bg: var(--color-surface);
+  --nav-section-border: var(--color-primary);
+  
+  /* Navigation Elevation */
+  --nav-shadow: none;
+  --nav-shadow-hover: none;
+  --nav-section-shadow: 0 4px 0 rgba(0, 0, 0, 0.2);
+  --nav-item-shadow: none;
+  
+  /* Logo/Brand */
+  --nav-logo-size: 48px;
+  --nav-brand-text: var(--font-family-display);
+  --nav-brand-size: var(--font-size-2xl);
+  --nav-brand-color: var(--color-primary);
+  
+  /* Icons */
+  --nav-icon-size: var(--icon-size-base);
+  --nav-icon-color: var(--color-text-secondary);
+  --nav-icon-color-active: var(--color-accent);
+  
+  /* Section Headers */
+  --nav-section-header-text: var(--font-family-body);
+  --nav-section-header-size: var(--font-size-sm);
+  --nav-section-header-weight: 600;
+  --nav-section-header-color: var(--color-text-secondary);
+}
+
+/* Navigation Option 3: Floating Action Nav */
+:root[data-navigation="floating-action"] {
+  /* Navigation Layout */
+  --nav-height: 56px;
+  --nav-padding: 8px 16px;
+  --nav-gap: 12px;
+  --nav-item-padding: 12px;
+  --nav-item-gap: 8px;
+  
+  /* Navigation Shape */
+  --nav-border-radius: 16px;
+  --nav-item-border-radius: 12px;
+  --nav-border-width: 0px;
+  --nav-border-style: none;
+  
+  /* Navigation Colors */
+  --nav-bg: rgba(255, 255, 255, 0.95);
+  --nav-bg-hover: rgba(255, 255, 255, 1);
+  --nav-border: transparent;
+  --nav-border-hover: transparent;
+  --nav-item-bg: transparent;
+  --nav-item-bg-hover: rgba(255, 215, 0, 0.1);
+  --nav-item-bg-active: var(--color-accent);
+  --nav-item-text: var(--color-text-primary);
+  --nav-item-text-hover: var(--color-text-primary);
+  --nav-item-text-active: var(--color-text-primary);
+  
+  /* Navigation Elevation */
+  --nav-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --nav-shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.16);
+  --nav-item-shadow: none;
+  
+  /* Logo/Brand */
+  --nav-logo-size: 32px;
+  --nav-brand-text: var(--font-family-body);
+  --nav-brand-size: var(--font-size-lg);
+  --nav-brand-color: var(--color-text-primary);
+  
+  /* Icons */
+  --nav-icon-size: var(--icon-size-base);
+  --nav-icon-color: var(--color-text-secondary);
+  --nav-icon-color-active: var(--color-text-primary);
+  
+  /* Backdrop */
+  --nav-backdrop-blur: 8px;
+  --nav-backdrop-opacity: 0.8;
+}
