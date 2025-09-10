@@ -51,7 +51,7 @@ EXTRACTION OUTPUT FORMAT
 
 For each extraction phase, generate:
 
-1. **Audit Report** (`design-audit.md`):
+1. **Audit Report** (`agents/tmp/extraction/design-audit.md`):
 ```markdown
 # Design System Audit - [Project Name]
 
@@ -193,6 +193,16 @@ bun run agents/storybook-extractor.ts --generate-stories
 bun run agents/storybook-extractor.ts --full-extraction
 ```
 
+FILE MANAGEMENT
+- All temporary and intermediate files MUST be stored in `agents/tmp/extraction/` directory
+- State file: `agents/tmp/extraction-state.json`
+- Audit reports: `agents/tmp/extraction/design-audit.md`
+- Analysis cache: `agents/tmp/extraction/cache/`
+- Extracted patterns: `agents/tmp/extraction/patterns/`
+- Screenshots/visualizations: `agents/tmp/extraction/screenshots/`
+- Never store temporary extraction files in the project root
+- Only final tokens and stories go to their respective src directories
+
 STATE MANAGEMENT
 
 Create and maintain `agents/tmp/extraction-state.json`:
@@ -213,7 +223,7 @@ Create and maintain `agents/tmp/extraction-state.json`:
     "components": { "total": 42, "documented": 0 }
   },
   "output": {
-    "auditReport": "design-audit.md",
+    "auditReport": "agents/tmp/extraction/design-audit.md",
     "tokens": "tokens/",
     "stories": "stories/"
   }

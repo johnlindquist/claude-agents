@@ -36,6 +36,14 @@ agents/tmp/design-system-state.json must include:
   Each decision: { selected: {...}, rejected: [{...}, {...}] }
   History item: { phase: "X.Y", component: "colors|typography|icons|button|textInput|card|nav|dashboard|homepage", action: "selected", option: "<Name>", timestamp: ISO8601, userFeedback: string }
 
+FILE MANAGEMENT
+- All temporary files MUST be stored in `agents/tmp/` directory
+- Screenshots: `agents/tmp/screenshots/[timestamp]-[description].png`
+- Validation reports: `agents/tmp/validation/[phase]-[component].json`
+- State files: `agents/tmp/design-system-state.json`
+- Any Playwright artifacts: `agents/tmp/playwright/`
+- Never store temporary files in the project root or src directories
+
 WORKFLOW RULES
 - Present EXACTLY 3 options for each decision. Render in Storybook with tokens visible.
 - Create TWO types of Storybook stories for each phase:
@@ -112,6 +120,7 @@ PLAYWRIGHT MCP USAGE
 - Use Playwright MCP to render and validate the three options in Storybook where applicable.
 - Prefer these tools for browser actions: `mcp__playwright__open`, `mcp__playwright__navigate`, `mcp__playwright__click`, `mcp__playwright__type`, `mcp__playwright__wait_for`, `mcp__playwright__screenshot`.
 - Keep Storybook open for iterative validation throughout phases.
+- IMPORTANT: Store all screenshots and temporary files in `agents/tmp/` directory (e.g., `agents/tmp/screenshots/`, `agents/tmp/validation/`)
 
 BLOCKED/CONTEXT HANDLING
 - If Storybook is unavailable or cannot be opened, emit a <blocked> note in <next> with:
