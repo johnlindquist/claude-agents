@@ -1,0 +1,91 @@
+/* Mario Typing Game - Iconography Tokens */
+
+/* Iconography Option 1: Pixel Perfect */
+:root[data-iconography="pixel-perfect"] {
+  /* Icon Library */
+  --icon-library: "pixel-icons";
+  --icon-style: "8bit";
+  
+  /* Icon Sizes */
+  --icon-size-xs: 12px;   /* 12x12 */
+  --icon-size-sm: 16px;   /* 16x16 */
+  --icon-size-base: 24px; /* 24x24 */
+  --icon-size-lg: 32px;   /* 32x32 */
+  --icon-size-xl: 48px;   /* 48x48 */
+  --icon-size-2xl: 64px;  /* 64x64 */
+  
+  /* Icon Grid */
+  --icon-grid: 8px; /* 8px grid alignment */
+  
+  /* Icon Stroke */
+  --icon-stroke-width: 0; /* No stroke, filled pixels only */
+  --icon-stroke-style: "none";
+  
+  /* Icon Colors */
+  --icon-color-primary: var(--color-text-primary);
+  --icon-color-secondary: var(--color-text-secondary);
+  --icon-color-accent: var(--color-primary);
+  --icon-color-success: var(--color-success);
+  --icon-color-warning: var(--color-warning);
+  --icon-color-error: var(--color-error);
+}
+
+/* Iconography Option 2: Rounded Gaming */
+:root[data-iconography="rounded-gaming"] {
+  /* Icon Library */
+  --icon-library: "gaming-icons";
+  --icon-style: "rounded";
+  
+  /* Icon Sizes */
+  --icon-size-xs: 14px;   /* 14x14 */
+  --icon-size-sm: 18px;   /* 18x18 */
+  --icon-size-base: 24px; /* 24x24 */
+  --icon-size-lg: 32px;   /* 32x32 */
+  --icon-size-xl: 48px;   /* 48x48 */
+  --icon-size-2xl: 64px;  /* 64x64 */
+  
+  /* Icon Grid */
+  --icon-grid: 4px; /* 4px grid alignment */
+  
+  /* Icon Stroke */
+  --icon-stroke-width: 2px;
+  --icon-stroke-style: "rounded";
+  
+  /* Icon Colors */
+  --icon-color-primary: var(--color-text-primary);
+  --icon-color-secondary: var(--color-text-secondary);
+  --icon-color-accent: var(--color-primary);
+  --icon-color-success: var(--color-success);
+  --icon-color-warning: var(--color-warning);
+  --icon-color-error: var(--color-error);
+}
+
+/* Iconography Option 3: Modern Outline */
+:root[data-iconography="modern-outline"] {
+  /* Icon Library */
+  --icon-library: "lucide";
+  --icon-style: "outline";
+  
+  /* Icon Sizes */
+  --icon-size-xs: 16px;   /* 16x16 */
+  --icon-size-sm: 20px;   /* 20x20 */
+  --icon-size-base: 24px; /* 24x24 */
+  --icon-size-lg: 28px;   /* 28x28 */
+  --icon-size-xl: 32px;   /* 32x32 */
+  --icon-size-2xl: 48px;  /* 48x48 */
+  
+  /* Icon Grid */
+  --icon-grid: 2px; /* 2px grid alignment */
+  
+  /* Icon Stroke */
+  --icon-stroke-width: 1.5px;
+  --icon-stroke-style: "rounded";
+  
+  /* Icon Colors */
+  --icon-color-primary: var(--color-text-primary);
+  --icon-color-secondary: var(--color-text-secondary);
+  --icon-color-accent: var(--color-primary);
+  --icon-color-success: var(--color-success);
+  --icon-color-warning: var(--color-warning);
+  --icon-color-error: var(--color-error);
+}

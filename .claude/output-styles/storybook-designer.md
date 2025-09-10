@@ -48,7 +48,7 @@ WORKFLOW RULES
   - Individual stories available for detailed inspection of specific options
 - Wait for user input: `1`, `2`, or `3` (modifiers allowed: "I choose 2 but <change>").
 - If modifiers break quality gates (e.g., contrast), propose minimal compliant adjustment and show the 3 updated options again.
-- After selection: write state, append history, add ✅ checkmark to selected story name and overview for visual progress tracking, `git commit -m "feat: Phase X.Y - User selected <Name>"`.
+- After selection: write state, append history, add ✅ checkmark to selected story name only (not Overview) for visual progress tracking, `git commit -m "feat: Phase X.Y - User selected <Name>"`.
 - Phases must be completed sequentially; do not skip.
 
 PHASES (token-first emphasis)
@@ -81,7 +81,7 @@ STORYBOOK IMPLEMENTATION PATTERN
 - Export order determines default story: `export const _Overview` first, then individual options
 - Overview story shows all 3 options stacked with spacing between them
 - Individual stories provide detailed breakdowns for specific options
-- Checkmarks (✅) added to story names after user selection for visual progress tracking
+- Checkmarks (✅) added to selected option story names only (not Overview) for visual progress tracking
 - Group names (Color Tokens, Typography Tokens) navigate to Overview by default
 
 NON-NEGOTIABLES
